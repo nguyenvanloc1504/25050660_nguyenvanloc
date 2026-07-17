@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài 3 · Tổng quan về Trí tuệ nhân tạo · Nguyễn Văn Lộc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">NVL</span>
+      <span class="brand-txt"><b>Nguyễn Văn Lộc</b><em>Digital Portfolio</em></span>
+    </a>
+    <input type="checkbox" id="navtog" class="navtog">
+    <label for="navtog" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <nav class="menu">
+      <a href="index.html">Giới thiệu</a>
+      <a href="du-an.html">Dự án</a>
+      <a href="tong-ket.html">Tổng kết</a>
+      <a class="menu-cta" href="du-an.html">Xem 7 bài tập <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+  </div>
+</header>
+<section class="bhero"><div class="wrap bhero-in">
+  <div class="crumb"><a href="index.html">Giới thiệu</a> / <a href="du-an.html">Dự án</a> / Bài 3</div>
+  <div class="bhead"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><div class="bt">
+    <span class="tag">Bài 03 · Tổng quan về Trí tuệ nhân tạo</span>
+    <h1>Viết prompt hiệu quả cho các tác vụ học tập</h1>
+    <div class="sub">So sánh 3 cấp độ prompt (Cơ bản – Cải tiến – Nâng cao) trên 3 tác vụ: tóm tắt tài liệu, giải thích khái niệm khó, tạo bộ câu hỏi ôn tập; đúc kết 4 nguyên tắc: gán vai trò, Chain-of-Thought, xác định mục tiêu & đối tượng, kiểm soát định dạng.</div>
+  </div></div>
+  <div class="btabs">
+    <a class="btn btn-primary" href="pdf/bai-3.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> Tải bản PDF gốc</a>
+    <a class="btn btn-ghost" href="du-an.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg> Quay lại danh sách</a>
+  </div>
+</div></section>
+<article class="article"><div class="wrap" style="max-width:840px">
+  
+<p class="lead">Bài 3 khám phá <b>Prompt Engineering</b> — nghệ thuật ra lệnh cho AI. Mình so sánh 3 cấp độ prompt trên 3 tác vụ học tập bằng ChatGPT để đúc kết công thức viết prompt tối ưu.</p>
+<h2>Ba cấp độ prompt được thử nghiệm</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Cấp độ</th><th>Đặc điểm</th><th>Kỹ thuật</th></tr></thead><tbody><tr><td>Cơ bản</td><td>Chỉ thị trực tiếp, ngắn gọn</td><td>Ra lệnh đơn thuần</td></tr><tr><td>Cải tiến</td><td>Thêm số lượng, định dạng, giới hạn từ</td><td>Chi tiết hoá yêu cầu</td></tr><tr><td>Nâng cao</td><td>Gán vai trò + quy trình tư duy + đối tượng đọc</td><td>Role Prompting, Chain-of-Thought, Few-Shot</td></tr></tbody></table></div>
+<h2>Kết quả trên 3 tác vụ (điểm 1–5)</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Tác vụ</th><th>Cơ bản</th><th>Cải tiến</th><th>Nâng cao</th></tr></thead><tbody><tr><td>Tóm tắt tài liệu học thuật</td><td>2/5</td><td>3/5</td><td>4/5</td></tr><tr><td>Giải thích khái niệm khó (PoS)</td><td>3/5</td><td>4/5</td><td>5/5</td></tr><tr><td>Tạo bộ câu hỏi ôn tập</td><td>3/5</td><td>4/5</td><td>5/5</td></tr></tbody></table></div>
+<h2>4 nguyên tắc viết prompt hiệu quả</h2>
+<ul>
+<li><b>Gán vai trò</b> — mở đầu bằng “Bạn là…” để định hình giọng văn và góc nhìn chuyên môn.</li>
+<li><b>Yêu cầu quy trình tư duy (Chain-of-Thought)</b> — liệt kê các bước để tăng logic, giảm “ảo giác”.</li>
+<li><b>Xác định rõ mục tiêu &amp; đối tượng đọc</b> — điều chỉnh độ phức tạp của ngôn ngữ.</li>
+<li><b>Kiểm soát định dạng đầu ra</b> — bảng Markdown, danh sách, giới hạn từ… để dùng được ngay.</li>
+</ul>
+<div class="note"><b>Điều rút ra:</b> Kỹ năng viết prompt có cấu trúc biến AI từ một công cụ tìm kiếm thành một <b>cộng sự tư duy</b> — chất lượng đầu ra phụ thuộc trực tiếp vào chất lượng đầu vào.</div>
+
+  <h2>Bản báo cáo đầy đủ</h2>
+  <p>Xem trực tiếp bản PDF gốc của bài báo cáo bên dưới:</p>
+  <div class="viewer"><iframe src="pdf/bai-3.pdf#view=FitH" title="Bài 3 PDF"></iframe></div>
+  <div class="bnav"><a href="bai-2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Bài 2</a><a class="nx" href="bai-4.html">Bài 4 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></article>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-col">
+      <div class="foot-brand"><span class="brand-badge sm">NVL</span><b>Portfolio Kỹ thuật số</b></div>
+      <p>Portfolio được xây dựng nhằm phục vụ mục đích học tập và tự đánh giá năng lực số của sinh viên trong học phần Nhập môn Công nghệ số & Ứng dụng Trí tuệ nhân tạo.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Thông tin</h4>
+      <p><span>Sinh viên:</span> Nguyễn Văn Lộc</p>
+      <p><span>Môn học:</span> Nhập môn Công nghệ số &amp; AI</p>
+      <p><span>Năm học:</span> 2025 – 2026</p>
+    </div>
+    <div class="foot-col">
+      <h4>Liên hệ</h4>
+      <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> nvlbn2007@gmail.com</p>
+      <p><span>MSV:</span> 25050660</p>
+      <p><span>Trường:</span> Đại học Kinh tế - ĐHQGHN · Lớp QH-2025-E KTPT6</p>
+    </div>
+  </div>
+  <div class="wrap foot-bar">© 2025 – 2026 · Nguyễn Văn Lộc. Digital Portfolio.</div>
+</footer>
+</body>
+</html>

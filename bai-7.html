@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài 7 · AI trong Kinh tế & Luật · Nguyễn Văn Lộc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">NVL</span>
+      <span class="brand-txt"><b>Nguyễn Văn Lộc</b><em>Digital Portfolio</em></span>
+    </a>
+    <input type="checkbox" id="navtog" class="navtog">
+    <label for="navtog" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <nav class="menu">
+      <a href="index.html">Giới thiệu</a>
+      <a href="du-an.html">Dự án</a>
+      <a href="tong-ket.html">Tổng kết</a>
+      <a class="menu-cta" href="du-an.html">Xem 7 bài tập <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+  </div>
+</header>
+<section class="bhero"><div class="wrap bhero-in">
+  <div class="crumb"><a href="index.html">Giới thiệu</a> / <a href="du-an.html">Dự án</a> / Bài 7</div>
+  <div class="bhead"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.3 1 2.5h6c0-1.2.3-1.8 1-2.5A6 6 0 0 0 12 3Z"/></svg></div><div class="bt">
+    <span class="tag">Bài 07 · AI trong Kinh tế & Luật</span>
+    <h1>Thiết lập quy trình làm việc tự động đơn giản</h1>
+    <div class="sub">Dựng luồng tự động Google Form → Zapier → Gmail để gửi email chào mừng tân thành viên câu lạc bộ; phân tích lợi ích của tự động hoá và đề xuất thêm 3 ý tưởng tự động hoá cho hoạt động CLB.</div>
+  </div></div>
+  <div class="btabs">
+    <a class="btn btn-primary" href="pdf/bai-7.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> Tải bản PDF gốc</a>
+    <a class="btn btn-ghost" href="du-an.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg> Quay lại danh sách</a>
+  </div>
+</div></section>
+<article class="article"><div class="wrap" style="max-width:840px">
+  
+<p class="lead">Bài 7 thực hành <b>tự động hoá quy trình</b> bằng Zapier: xây một luồng gửi email chào mừng tự động cho tân thành viên câu lạc bộ.</p>
+<h2>Luồng tự động đã thiết lập</h2>
+<div class="grid g3" style="margin:18px 0">
+  <div class="card"><div class="ic soft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><h3>1 · Google Form</h3><p>Tạo biểu mẫu đăng ký cho tân thành viên câu lạc bộ.</p></div>
+  <div class="card"><div class="ic soft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>2 · Zapier (Trigger)</h3><p>Tạo Zap: khi có phản hồi mới trong Google Sheets, luồng tự kích hoạt.</p></div>
+  <div class="card"><div class="ic soft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><h3>3 · Gmail (Action)</h3><p>Tự động gửi email chào mừng ngay cho người vừa đăng ký, 24/7.</p></div>
+</div>
+<h2>Lợi ích của tự động hoá</h2>
+<ul>
+<li>Tiết kiệm lớn thời gian &amp; công sức cho ban điều hành, chạy tự động 24/7.</li>
+<li>Giảm thiểu sai sót của con người (gõ nhầm email, quên gửi, gửi nhầm nội dung).</li>
+<li>Tạo ấn tượng chuyên nghiệp, chu đáo với tân thành viên ngay từ đầu.</li>
+<li>Giải phóng thời gian để tập trung vào công việc chiến lược hơn.</li>
+</ul>
+<h2>3 ý tưởng tự động hoá khác cho CLB</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Ý tưởng</th><th>Công cụ kết nối</th><th>Lợi ích</th></tr></thead><tbody><tr><td>Nhắc lịch họp/sự kiện</td><td>Google Calendar × Discord/Slack/Zalo</td><td>Đảm bảo tham gia đúng giờ, không cần nhắc thủ công</td></tr><tr><td>Thông báo khi có phân công nhiệm vụ</td><td>Trello/Notion × Gmail/Slack</td><td>Phân công minh bạch, không ai bị sót việc</td></tr><tr><td>Tổng hợp phản hồi sau sự kiện</td><td>Google Forms × Google Docs/Trello</td><td>Theo dõi &amp; rút kinh nghiệm mà không copy-paste thủ công</td></tr></tbody></table></div>
+<div class="note"><b>Điều rút ra:</b> Tự động hoá không thay thế con người mà <b>giải phóng con người</b> khỏi việc lặp lại, để dành trí lực cho tư duy và chiến lược.</div>
+
+  <h2>Bản báo cáo đầy đủ</h2>
+  <p>Xem trực tiếp bản PDF gốc của bài báo cáo bên dưới:</p>
+  <div class="viewer"><iframe src="pdf/bai-7.pdf#view=FitH" title="Bài 7 PDF"></iframe></div>
+  <div class="bnav"><a href="bai-6.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Bài 6</a><a class="nx" href="tong-ket.html">Tổng kết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></article>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-col">
+      <div class="foot-brand"><span class="brand-badge sm">NVL</span><b>Portfolio Kỹ thuật số</b></div>
+      <p>Portfolio được xây dựng nhằm phục vụ mục đích học tập và tự đánh giá năng lực số của sinh viên trong học phần Nhập môn Công nghệ số & Ứng dụng Trí tuệ nhân tạo.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Thông tin</h4>
+      <p><span>Sinh viên:</span> Nguyễn Văn Lộc</p>
+      <p><span>Môn học:</span> Nhập môn Công nghệ số &amp; AI</p>
+      <p><span>Năm học:</span> 2025 – 2026</p>
+    </div>
+    <div class="foot-col">
+      <h4>Liên hệ</h4>
+      <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> nvlbn2007@gmail.com</p>
+      <p><span>MSV:</span> 25050660</p>
+      <p><span>Trường:</span> Đại học Kinh tế - ĐHQGHN · Lớp QH-2025-E KTPT6</p>
+    </div>
+  </div>
+  <div class="wrap foot-bar">© 2025 – 2026 · Nguyễn Văn Lộc. Digital Portfolio.</div>
+</footer>
+</body>
+</html>
